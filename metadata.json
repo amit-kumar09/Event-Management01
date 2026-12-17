@@ -1,0 +1,6 @@
+{
+  "name": "S.K Tent House",
+  "description": "Wedding tent house, Jaimala stage, light decoration, and event booking management platform for S.K Tent House, Khampur Bijhuri, Sultanpur, UP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
